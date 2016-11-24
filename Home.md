@@ -4,7 +4,7 @@
 * Kisilerin oylariyla trend’leri hareket ettirmek
 
 
-##Gelistirme yontemi**
+##Gelistirme yontemi
 
 * Asla CodeFiction/tech-radar icine master push yapilmamali
 * Gelistiriciler repository'den fork yaratip, yaptiklari degisiklikleri PR (Pull Request) olarak gondermesi gerekiyor. 
@@ -12,7 +12,7 @@
 * Issue'lar need help (Help wanted) olarak taglenmeli
 
 
-##Fork olusturduktan sonra...**
+##Fork olusturduktan sonra...
 
 * fork'lanip clone'lanan proje icerisinde;
 
@@ -35,7 +35,7 @@
 * DB: mongoDb
 * CI: travis-ci (https://github.com/travis-ci/travis-ci/issues/6086)
 
-**Hosting (Production)**
+**Hosting (Production)
 
 * **Development**
 	* Heroku
@@ -47,7 +47,7 @@
 	* https://www.vpscheap.net/pricing.aspx (vps)
 
 
-##Uygulamanin isterleri (Requirements)** 
+##Uygulamanin isterleri (Requirements)
 
  * Radar arayuz uygulamasinin hazirlanmasi
 	* Radar item
