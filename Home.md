@@ -1,10 +1,10 @@
-**Uygulama amacı**
+##Uygulama amaci
 
 * Herkesin sirketlerden bagimsiz olarak kullandigi teknolojileri paylastigi bir ortam gelistirmek
 * Kisilerin oylariyla trend’leri hareket ettirmek
 
 
-**Gelistirme yontemi**
+##Gelistirme yontemi**
 
 * Asla CodeFiction/tech-radar icine master push yapilmamali
 * Gelistiriciler repository'den fork yaratip, yaptiklari degisiklikleri PR (Pull Request) olarak gondermesi gerekiyor. 
@@ -12,23 +12,23 @@
 * Issue'lar need help (Help wanted) olarak taglenmeli
 
 
-**Fork olusturduktan sonra...**
+##Fork olusturduktan sonra...**
 
 * fork'lanip clone'lanan proje icerisinde;
 
-    git remote add upstream git@github.com:CodeFiction/codefiction-tech.git`
+    `git remote add upstream git@github.com:CodeFiction/codefiction-tech.git`
 
 * PR yaratmadan once local reponun sync olmasi icin;
 
-    git pull upstream master --rebase
+    `git pull upstream master --rebase
 
 * PR'da codereview sonrasi degisiklik yapilacaksa;
 	
-    git commit --amend
-    git push origin master --force
+    `git commit --amend`
+    `git push origin master --force`
 
 
-**Kullanilacak teknolojiler**
+##Kullanilacak teknolojiler
 
 * Backend: dotnet-core
 * Frontend: angular2
@@ -47,7 +47,7 @@
 	* https://www.vpscheap.net/pricing.aspx (vps)
 
 
-**Uygulamanin isterleri (Requirements)** 
+##Uygulamanin isterleri (Requirements)** 
 
  * Radar arayuz uygulamasinin hazirlanmasi
 	* Radar item
