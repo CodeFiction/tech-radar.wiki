@@ -16,7 +16,7 @@
 
 * fork'lanip clone'lanan proje icerisinde;
 
-    `git remote add upstream git@github.com:CodeFiction/codefiction-tech.git`
+    `git remote add upstream git@github.com:CodeFiction/tech-radar.git`
 
 * PR yaratmadan once local reponun sync olmasi icin;
 
