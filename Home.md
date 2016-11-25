@@ -20,12 +20,12 @@
 
 * PR yaratmadan once local reponun sync olmasi icin;
 
-    `git pull upstream master --rebase
+    `git pull --rebase upstream master`
 
 * PR'da codereview sonrasi degisiklik yapilacaksa;
 	
     `git commit --amend`
-    `git push origin master --force`
+    `git push origin master` (`--force` *opsiyonel*)
 
 
 ##Kullanilacak teknolojiler
